@@ -1,0 +1,656 @@
+<battery_usage_stats custom_component_0="GPU" includes_proc_state_data="true" start_timestamp="1773077353138" end_timestamp="1773100802913" duration="23449775" battery_capacity="4750.0" discharge_pct="9" discharge_lower="380.0" discharge_upper="427.5" discharge_duration="23449775" battery_remaining="186965328" charge_remaining="-1">
+<aggregate scope="0" power="389.0">
+<power_components>
+<component id="0" power="0.11788241666666668" duration="3857970" model="1" />
+<component id="1" power="0.126877" model="0" />
+<component id="4" power="0.006849138888888889" duration="123305" model="0" />
+<component id="8" power="0.006240000000000001" duration="2483501" model="2" />
+<component id="9" power="2.372198445875256" model="1" />
+<component id="12" power="0.015022583333333336" duration="540813" model="1" />
+<component id="16" power="0.12218841666666667" duration="23449775" model="1" />
+<custom_component id="1000" power="0.006419166666666668" />
+</power_components>
+</aggregate>
+<aggregate scope="1" power="2.638341584764144">
+<power_components>
+<component id="0" power="0.11788241666666668" duration="3857970" model="1" />
+<component id="1" power="0.126396" model="0" />
+<component id="4" power="0.006842138888888889" duration="123305" model="0" />
+<component id="8" duration="711434" model="2" />
+<component id="9" power="2.372198445875256" model="1" />
+<component id="12" power="0.012885777777777779" duration="463888" model="1" />
+</power_components>
+</aggregate>
+<uid uid="10350" time_in_foreground="0" time_in_background="1540058" time_in_foreground_service="21909717">
+<power_components>
+<component id="1" power="0.002838" model="0" />
+<component id="1" process_state="2" power="7.67E-4" model="0" />
+<component id="1" process_state="3" power="0.002051" model="0" />
+<component id="8" duration="20201" model="2" />
+<component id="9" power="1.148788177408278" duration="24348248" model="1" />
+<component id="12" power="2.275277777777778E-4" duration="8191" model="1" />
+</power_components>
+</uid>
+<uid uid="1000" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="0.044197" model="0" />
+<component id="4" power="1.0180555555555556E-4" duration="1865" model="0" />
+<component id="9" power="0.9665359859354794" duration="44104559" model="1" />
+<component id="12" power="0.003482833333333334" duration="125382" model="1" />
+</power_components>
+</uid>
+<uid uid="1001" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="0.00268" model="0" />
+<component id="4" power="2.7294444444444447E-4" duration="4102" model="0" />
+<component id="9" power="0.16283413767814636" duration="3448252" model="1" />
+<component id="12" power="5.500000000000001E-6" duration="198" model="1" />
+</power_components>
+</uid>
+<uid uid="10265" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.4E-5" model="0" />
+<component id="9" power="0.05658513167145429" duration="1198473" model="1" />
+<component id="12" power="9.722222222222223E-6" duration="350" model="1" />
+</power_components>
+</uid>
+<uid uid="10440" time_in_foreground="456079" time_in_background="837001" time_in_foreground_service="8864">
+<power_components>
+<component id="0" power="0.014853749170381922" duration="456079" model="1" />
+<component id="1" power="0.007152" model="0" />
+<component id="1" process_state="1" power="0.00238" model="0" />
+<component id="1" process_state="2" power="0.002968" model="0" />
+<component id="1" process_state="3" power="5.4999999999999995E-5" model="0" />
+<component id="1" process_state="4" power="0.001292" model="0" />
+<component id="4" power="0.0016620555555555557" duration="29666" model="0" />
+<component id="4" process_state="1" power="7.96E-4" model="0" />
+<component id="4" process_state="2" power="3.3E-5" model="0" />
+<component id="4" process_state="4" power="9.0E-6" model="0" />
+<component id="8" duration="181313" model="2" />
+<component id="9" power="0.02079959399998188" duration="440462" model="1" />
+<component id="12" power="6.5277777777777784E-6" duration="235" model="1" />
+</power_components>
+</uid>
+<uid uid="10450" time_in_foreground="1100565" time_in_background="2139344" time_in_foreground_service="39509">
+<power_components>
+<component id="0" power="0.03584360704110775" duration="1100565" model="1" />
+<component id="1" power="0.0052" model="0" />
+<component id="1" process_state="1" power="0.002776" model="0" />
+<component id="1" process_state="2" power="0.0018859999999999999" model="0" />
+<component id="1" process_state="3" power="1.13E-4" model="0" />
+<component id="1" process_state="4" power="1.8E-5" model="0" />
+<component id="4" power="5.019444444444445E-5" duration="943" model="0" />
+<component id="4" process_state="1" power="2.1E-5" model="0" />
+<component id="4" process_state="2" power="3.0E-6" model="0" />
+<component id="8" duration="103607" model="2" />
+<component id="12" power="2.975E-5" duration="1071" model="1" />
+</power_components>
+</uid>
+<uid uid="10438" time_in_foreground="662944" time_in_background="119140" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="0.021591004825939526" duration="662944" model="1" />
+<component id="1" power="0.00555" model="0" />
+<component id="1" process_state="1" power="0.002919" model="0" />
+<component id="1" process_state="2" power="0.001079" model="0" />
+<component id="1" process_state="4" power="0.001132" model="0" />
+<component id="8" duration="52040" model="2" />
+</power_components>
+</uid>
+<uid uid="0" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="0.01736" model="0" />
+<component id="8" duration="22580" model="2" />
+<component id="12" power="0.002136805555555556" duration="76925" model="1" />
+</power_components>
+</uid>
+<uid uid="10459" time_in_foreground="133294" time_in_background="1557505" time_in_foreground_service="61594">
+<power_components>
+<component id="0" power="0.004341168179014794" duration="133294" model="1" />
+<component id="1" power="0.001473" model="0" />
+<component id="1" process_state="1" power="3.76E-4" model="0" />
+<component id="1" process_state="2" power="5.18E-4" model="0" />
+<component id="1" process_state="3" power="7.1E-5" model="0" />
+<component id="1" process_state="4" power="4.44E-4" model="0" />
+<component id="4" power="1.4916666666666669E-5" duration="285" model="0" />
+<component id="4" process_state="1" power="7.0E-6" model="0" />
+<component id="8" duration="102682" model="2" />
+<component id="9" power="0.010260585695505142" duration="217283" model="1" />
+<component id="12" power="2.694444444444445E-6" duration="97" model="1" />
+</power_components>
+</uid>
+<uid uid="10347" time_in_foreground="134478" time_in_background="31132" time_in_foreground_service="23284165">
+<power_components>
+<component id="0" power="0.004379729127924373" duration="134478" model="1" />
+<component id="1" power="0.001054" model="0" />
+<component id="1" process_state="1" power="5.14E-4" model="0" />
+<component id="1" process_state="2" power="1.17E-4" model="0" />
+<component id="1" process_state="3" power="2.76E-4" model="0" />
+<component id="12" power="0.008342555555555556" duration="300332" model="1" />
+</power_components>
+</uid>
+<uid uid="10362" time_in_foreground="216692" time_in_background="99913" time_in_foreground_service="18714">
+<power_components>
+<component id="0" power="0.007057305017833313" duration="216692" model="1" />
+<component id="1" power="0.005573" model="0" />
+<component id="1" process_state="1" power="0.003097" model="0" />
+<component id="1" process_state="2" power="4.3E-5" model="0" />
+<component id="1" process_state="3" power="3.3E-5" model="0" />
+<component id="1" process_state="4" power="0.002257" model="0" />
+<component id="8" duration="124011" model="2" />
+<component id="12" power="3.944444444444445E-6" duration="142" model="1" />
+</power_components>
+</uid>
+<uid uid="10453" time_in_foreground="137430" time_in_background="60013" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="0.004475870953246231" duration="137430" model="1" />
+<component id="1" power="0.001519" model="0" />
+<component id="1" process_state="1" power="9.86E-4" model="0" />
+<component id="1" process_state="2" power="1.16E-4" model="0" />
+<component id="1" process_state="4" power="2.94E-4" model="0" />
+<component id="9" power="0.0063001057133078575" duration="133414" model="1" />
+</power_components>
+</uid>
+<uid uid="10396" time_in_foreground="3920615" time_in_background="0" time_in_foreground_service="19529160">
+<power_components>
+<component id="1" power="0.007099" model="0" />
+<component id="1" process_state="1" power="0.005574" model="0" />
+<component id="1" process_state="3" power="4.51E-4" model="0" />
+<component id="4" power="0.004740222222222222" duration="86444" model="0" />
+<component id="4" process_state="1" power="0.0021379999999999997" model="0" />
+<component id="4" process_state="3" power="1.3E-4" model="0" />
+<component id="12" power="4.8472222222222224E-5" duration="1745" model="1" />
+</power_components>
+</uid>
+<uid uid="10472" time_in_foreground="291837" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="0.009504655107200177" duration="291837" model="1" />
+<component id="1" power="0.001267" model="0" />
+<component id="1" process_state="1" power="0.001104" model="0" />
+<component id="1" process_state="4" power="6.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10394" time_in_foreground="242739" time_in_background="42264" time_in_foreground_service="23146082">
+<power_components>
+<component id="0" power="0.007905613325475055" duration="242739" model="1" />
+<component id="1" power="0.0015680000000000002" model="0" />
+<component id="1" process_state="1" power="1.32E-4" model="0" />
+<component id="1" process_state="2" power="2.3E-5" model="0" />
+<component id="1" process_state="3" power="0.001409" model="0" />
+<component id="9" power="9.472777310293168E-5" duration="2006" model="1" />
+</power_components>
+</uid>
+<uid uid="1036" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="0.0066820000000000004" model="0" />
+</power_components>
+</uid>
+<uid uid="10464" time_in_foreground="142930" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="0.004654996982809312" duration="142930" model="1" />
+<component id="1" power="7.869999999999999E-4" model="0" />
+<component id="1" process_state="1" power="4.24E-4" model="0" />
+<component id="1" process_state="4" power="8.7E-5" model="0" />
+<component id="8" duration="25744" model="2" />
+</power_components>
+</uid>
+<uid uid="10346" time_in_foreground="93336" time_in_background="3526" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="0.0030398012900545016" duration="93336" model="1" />
+<component id="1" power="6.870000000000001E-4" model="0" />
+<component id="1" process_state="1" power="3.2E-4" model="0" />
+<component id="1" process_state="2" power="1.0E-6" model="0" />
+<component id="1" process_state="4" power="2.41E-4" model="0" />
+<component id="12" power="7.222222222222223E-6" duration="260" model="1" />
+</power_components>
+</uid>
+<uid uid="1041" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="0.001274" model="0" />
+<component id="12" power="5.412777777777778E-4" duration="19486" model="1" />
+</power_components>
+</uid>
+<uid uid="10361" time_in_foreground="0" time_in_background="22198358" time_in_foreground_service="1251417">
+<power_components>
+<component id="1" power="0.001639" model="0" />
+<component id="1" process_state="2" power="6.33E-4" model="0" />
+<component id="1" process_state="3" power="9.87E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10426" time_in_foreground="0" time_in_background="218921" time_in_foreground_service="15191">
+<power_components>
+<component id="1" power="0.001499" model="0" />
+<component id="1" process_state="2" power="2.58E-4" model="0" />
+<component id="1" process_state="3" power="2.4E-5" model="0" />
+<component id="1" process_state="4" power="3.7E-4" model="0" />
+<component id="8" duration="41472" model="2" />
+</power_components>
+</uid>
+<uid uid="10348" time_in_foreground="0" time_in_background="1193936" time_in_foreground_service="230575">
+<power_components>
+<component id="1" power="9.209999999999999E-4" model="0" />
+<component id="1" process_state="2" power="1.28E-4" model="0" />
+<component id="1" process_state="3" power="2.01E-4" model="0" />
+<component id="1" process_state="4" power="5.8E-4" model="0" />
+<component id="8" duration="7796" model="2" />
+<component id="12" power="4.102777777777778E-5" duration="1477" model="1" />
+</power_components>
+</uid>
+<uid uid="1066" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="7.920000000000001E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="1069" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="7.17E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10351" time_in_foreground="0" time_in_background="0" time_in_foreground_service="23449775">
+<power_components>
+<component id="1" power="6.55E-4" model="0" />
+<component id="12" power="2.3361111111111115E-5" duration="841" model="1" />
+</power_components>
+</uid>
+<uid uid="1013" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="6.020000000000001E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10349" time_in_foreground="0" time_in_background="0" time_in_foreground_service="23449775">
+<power_components>
+<component id="1" power="4.6699999999999997E-4" model="0" />
+<component id="12" power="3.5194444444444445E-5" duration="1267" model="1" />
+</power_components>
+</uid>
+<uid uid="10297" time_in_foreground="23442860" time_in_background="0" time_in_foreground_service="6915">
+<power_components>
+<component id="1" power="5.0E-4" model="0" />
+<component id="1" process_state="1" power="3.89E-4" model="0" />
+<component id="1" process_state="3" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10341" time_in_foreground="0" time_in_background="0" time_in_foreground_service="23449775">
+<power_components>
+<component id="1" power="3.9799999999999997E-4" model="0" />
+<component id="12" power="2.694444444444445E-6" duration="97" model="1" />
+</power_components>
+</uid>
+<uid uid="10416" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.95E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10383" time_in_foreground="0" time_in_background="28270" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.59E-4" model="0" />
+<component id="1" process_state="2" power="6.0E-6" model="0" />
+<component id="1" process_state="4" power="3.31E-4" model="0" />
+<component id="12" power="1.3166666666666669E-5" duration="474" model="1" />
+</power_components>
+</uid>
+<uid uid="1046" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.61E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10326" time_in_foreground="0" time_in_background="262514" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.4899999999999997E-4" model="0" />
+<component id="1" process_state="4" power="2.0899999999999998E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10276" time_in_foreground="7213" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="0" power="2.349156456797283E-4" duration="7213" model="1" />
+<component id="1" power="6.0E-5" model="0" />
+<component id="1" process_state="1" power="2.0E-6" model="0" />
+<component id="1" process_state="4" power="5.8E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10363" time_in_foreground="0" time_in_background="413" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.37E-4" model="0" />
+<component id="1" process_state="4" power="1.4E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10439" time_in_foreground="0" time_in_background="94" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.16E-4" model="0" />
+<component id="1" process_state="4" power="1.3E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10329" time_in_foreground="0" time_in_background="64707" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.85E-4" model="0" />
+<component id="1" process_state="2" power="2.9E-5" model="0" />
+<component id="1" process_state="4" power="8.4E-5" model="0" />
+<component id="12" power="9.166666666666667E-7" duration="33" model="1" />
+</power_components>
+</uid>
+<uid uid="10266" time_in_foreground="0" time_in_background="15892" time_in_foreground_service="7395">
+<power_components>
+<component id="1" power="1.5000000000000001E-4" model="0" />
+<component id="1" process_state="2" power="1.0E-5" model="0" />
+<component id="1" process_state="3" power="3.0E-6" model="0" />
+<component id="1" process_state="4" power="9.7E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="9999" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.25E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10382" time_in_foreground="0" time_in_background="524" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.18E-4" model="0" />
+<component id="1" process_state="4" power="7.2E-5" model="0" />
+<component id="8" duration="1382" model="2" />
+</power_components>
+</uid>
+<uid uid="10461" time_in_foreground="0" time_in_background="579894" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.0700000000000001E-4" model="0" />
+<component id="1" process_state="2" power="4.1E-5" model="0" />
+<component id="1" process_state="4" power="3.0E-6" model="0" />
+<component id="8" duration="413" model="2" />
+</power_components>
+</uid>
+<uid uid="10466" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.07E-4" model="0" />
+<component id="1" process_state="4" power="9.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10411" time_in_foreground="0" time_in_background="0" time_in_foreground_service="23449775">
+<power_components>
+<component id="1" power="1.0E-4" model="0" />
+</power_components>
+</uid>
+<uid uid="10270" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="9.5E-5" model="0" />
+<component id="8" duration="2206" model="2" />
+</power_components>
+</uid>
+<uid uid="10261" time_in_foreground="0" time_in_background="181247" time_in_foreground_service="103327">
+<power_components>
+<component id="1" power="8.8E-5" model="0" />
+<component id="1" process_state="2" power="3.4E-5" model="0" />
+<component id="1" process_state="3" power="3.0E-6" model="0" />
+<component id="1" process_state="4" power="4.3E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10380" time_in_foreground="0" time_in_background="270" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="7.400000000000001E-5" model="0" />
+<component id="1" process_state="4" power="3.8E-5" model="0" />
+<component id="8" duration="1411" model="2" />
+<component id="12" power="1.2000000000000002E-5" duration="432" model="1" />
+</power_components>
+</uid>
+<uid uid="10293" time_in_foreground="0" time_in_background="23449775" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="8.400000000000001E-5" model="0" />
+<component id="8" duration="15719" model="2" />
+</power_components>
+</uid>
+<uid uid="10359" time_in_foreground="0" time_in_background="1129" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="6.2E-5" model="0" />
+<component id="1" process_state="4" power="4.6E-5" model="0" />
+<component id="12" power="2.0444444444444446E-5" duration="736" model="1" />
+</power_components>
+</uid>
+<uid uid="10344" time_in_foreground="0" time_in_background="1824" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="6.6E-5" model="0" />
+<component id="1" process_state="4" power="5.8E-5" model="0" />
+<component id="12" power="1.0194444444444446E-5" duration="367" model="1" />
+</power_components>
+</uid>
+<uid uid="10465" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="6.0E-5" model="0" />
+<component id="1" process_state="4" power="5.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10371" time_in_foreground="737180" time_in_background="51" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="6.0E-5" model="0" />
+<component id="1" process_state="1" power="3.2E-5" model="0" />
+<component id="1" process_state="4" power="4.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10455" time_in_foreground="0" time_in_background="11991" time_in_foreground_service="512474">
+<power_components>
+<component id="1" power="5.599999999999999E-5" model="0" />
+<component id="1" process_state="2" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="1073" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="5.1E-5" model="0" />
+<component id="8" duration="3793" model="2" />
+</power_components>
+</uid>
+<uid uid="1040" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.9E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10377" time_in_foreground="0" time_in_background="108179" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.8E-5" model="0" />
+<component id="1" process_state="2" power="2.7E-5" model="0" />
+<component id="1" process_state="4" power="1.7E-5" model="0" />
+<component id="8" duration="882" model="2" />
+</power_components>
+</uid>
+<uid uid="1002" time_in_foreground="2931443" time_in_background="239" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.5E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10415" time_in_foreground="0" time_in_background="2454" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.2999999999999995E-5" model="0" />
+<component id="1" process_state="4" power="4.2E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="1082" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.7999999999999995E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10378" time_in_foreground="0" time_in_background="125" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.5E-5" model="0" />
+<component id="1" process_state="4" power="1.8E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10345" time_in_foreground="0" time_in_background="218" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.9E-5" model="0" />
+<component id="1" process_state="4" power="1.5E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10336" time_in_foreground="0" time_in_background="1364" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.8E-5" model="0" />
+<component id="1" process_state="4" power="1.2E-5" model="0" />
+<component id="12" power="9.833333333333335E-6" duration="354" model="1" />
+</power_components>
+</uid>
+<uid uid="10358" time_in_foreground="0" time_in_background="80" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.7E-5" model="0" />
+<component id="1" process_state="4" power="1.5E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10327" time_in_foreground="0" time_in_background="231" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.7E-5" model="0" />
+<component id="1" process_state="4" power="1.6E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10291" time_in_foreground="0" time_in_background="11498" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.6000000000000002E-5" model="0" />
+<component id="1" process_state="4" power="1.7E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="1047" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.6000000000000002E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10376" time_in_foreground="0" time_in_background="159" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="2.4999999999999998E-5" model="0" />
+<component id="1" process_state="4" power="1.3E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10262" time_in_foreground="0" time_in_background="7639995" time_in_foreground_service="6032">
+<power_components>
+<component id="1" power="1.1000000000000001E-5" model="0" />
+<component id="1" process_state="2" power="2.0E-6" model="0" />
+<component id="1" process_state="4" power="8.000000000000001E-6" model="0" />
+<component id="12" power="8.25E-6" duration="297" model="1" />
+</power_components>
+</uid>
+<uid uid="10405" time_in_foreground="126688" time_in_background="671" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.8E-5" model="0" />
+<component id="1" process_state="1" power="1.0E-6" model="0" />
+<component id="1" process_state="4" power="1.4E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10360" time_in_foreground="0" time_in_background="68" time_in_foreground_service="46897">
+<power_components>
+<component id="1" power="1.8E-5" model="0" />
+<component id="1" process_state="3" power="4.0E-6" model="0" />
+<component id="1" process_state="4" power="1.2E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10294" time_in_foreground="0" time_in_background="23449775" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.7E-5" model="0" />
+<component id="12" power="2.777777777777778E-7" duration="10" model="1" />
+</power_components>
+</uid>
+<uid uid="1017" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.7E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10353" time_in_foreground="0" time_in_background="291" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.6000000000000003E-5" model="0" />
+<component id="1" process_state="4" power="1.0E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10406" time_in_foreground="179" time_in_background="68" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.6E-5" model="0" />
+<component id="1" process_state="4" power="7.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="1092" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.2E-5" model="0" />
+</power_components>
+</uid>
+<uid uid="10335" time_in_foreground="0" time_in_background="160" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.0E-5" model="0" />
+<component id="1" process_state="4" power="5.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10388" time_in_foreground="0" time_in_background="105" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="9.000000000000002E-6" model="0" />
+<component id="1" process_state="4" power="8.000000000000001E-6" model="0" />
+<component id="8" duration="2629" model="2" />
+<component id="12" power="2.2222222222222224E-7" duration="8" model="1" />
+</power_components>
+</uid>
+<uid uid="10304" time_in_foreground="0" time_in_background="145" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="8.999999999999999E-6" model="0" />
+<component id="1" process_state="4" power="4.9999999999999996E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10340" time_in_foreground="0" time_in_background="58" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="8.0E-6" model="0" />
+<component id="1" process_state="4" power="4.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10274" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="7.000000000000001E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10292" time_in_foreground="0" time_in_background="6013" time_in_foreground_service="6011">
+<power_components>
+<component id="1" power="6.0E-6" model="0" />
+<component id="1" process_state="4" power="4.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10421" time_in_foreground="138" time_in_background="9073595" time_in_foreground_service="13629596">
+<power_components>
+<component id="1" power="4.9999999999999996E-6" model="0" />
+<component id="1" process_state="2" power="2.0E-6" model="0" />
+<component id="1" process_state="3" power="2.0E-6" model="0" />
+<component id="1" process_state="4" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10372" time_in_foreground="0" time_in_background="244" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.9999999999999996E-6" model="0" />
+<component id="1" process_state="4" power="4.9999999999999996E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="1053" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="4.9999999999999996E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10456" time_in_foreground="0" time_in_background="36" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.0E-6" model="0" />
+<component id="1" process_state="4" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10315" time_in_foreground="0" time_in_background="30142" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.0E-6" model="0" />
+<component id="1" process_state="4" power="2.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="1019" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="3.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10398" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10288" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="1068" time_in_foreground="23449775" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="1" power="1.0E-6" model="0" />
+</power_components>
+</uid>
+<uid uid="10443" time_in_foreground="0" time_in_background="0" time_in_foreground_service="0">
+<power_components>
+<component id="12" power="1.6666666666666668E-7" duration="6" model="1" />
+</power_components>
+</uid>
+</battery_usage_stats>
